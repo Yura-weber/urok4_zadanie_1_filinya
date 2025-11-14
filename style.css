@@ -1,0 +1,39 @@
+body{background-color: blueviolet;}
+.header{
+    background-color: aqua;
+    height: 15%;
+    }     
+
+    h1{font-size: 28px;
+        font-family: 'Times New Roman', Times, serif;
+        color: brown;
+        font-weight: 800;
+        text-align: left;
+        text-decoration: underline;
+    } 
+    h2{font-size: 24px;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        color: rgb(58, 68, 22);
+        font-weight: 300;
+        text-align: left;
+        text-decoration: underline;    
+    }
+    img{height: 15%;
+    }   
+.content1{
+    background-color: rgba(110, 226, 43, 0);
+    height: 20%;
+}
+.content2{
+    background-color: rgb(43, 107, 226);
+    height: 20%;        
+}
+ 
+.content3{
+    background-color: rgb(226, 43, 119);
+    height: 20%;
+}   
+.footer{
+    background-color: rgb(102, 155, 201);
+    height: 25%;            
+}
